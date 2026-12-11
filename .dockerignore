@@ -1,0 +1,8 @@
+*
+!Dockerfile
+!pyproject.toml
+!uv.lock
+!api.py
+!service.py
+!modele-credit.json
+!release.txt

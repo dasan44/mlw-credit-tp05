@@ -1,0 +1,33 @@
+[project]
+name = "mlw-tp"
+version = "0.1.0"
+description = "Travaux pratiques MLOps, du contrat d’API à la mise en service."
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "fastapi",
+    "pydantic",
+    "uvicorn",
+]
+
+[dependency-groups]
+dev = [
+    "httpx",
+    "ipykernel",
+    "ipywidgets>=8.1.9",
+    "lime>=0.2.0.1",
+    "matplotlib>=3.11.2",
+    "numpy",
+    "onnx>=1.23.2",
+    "onnxruntime>=1.32.0",
+    "pandas>=3.1.2",
+    "pillow>=13.0.0",
+    "scikit-learn",
+    "scipy>=1.18.1",
+    "shap>=0.54.1",
+]
+
+[tool.ruff]
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "UP"]

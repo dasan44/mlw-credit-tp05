@@ -1,0 +1,8 @@
+{
+  "version_modele": "credit-v1",
+  "intercept": -2.3638736720005133,
+  "coefficients": {
+    "part_du_revenu": 1.835556720679012,
+    "retards_recents": 0.6660013063184193
+  }
+}
